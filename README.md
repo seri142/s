@@ -1,2 +1,2 @@
 # s
-デュエルマスターズプレイス戦績記録
+DMolaysBattlelog
